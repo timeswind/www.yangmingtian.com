@@ -14,7 +14,7 @@ const { Content: EnContent } = await render(enEntry);
 const { Content: ZhContent } = await render(zhEntry);
 ---
 
-<BaseLayout title="现在 · 杨明天" description="杨明天最近在专注的事情。" lang="zh">
+<BaseLayout title="现在 · 杨铭添" description="杨铭添最近在专注的事情。" lang="zh">
   <div class="lang-switch" role="tablist" aria-label="Language">
     <button type="button" class="lang-btn is-active" data-lang="zh" role="tab" aria-selected="true">中文</button>
     <button type="button" class="lang-btn" data-lang="en" role="tab" aria-selected="false">English</button>
@@ -109,8 +109,8 @@ const { Content: ZhContent } = await render(zhEntry);
   const articles = document.querySelectorAll<HTMLElement>('[data-lang-content]');
   const pageMeta = {
     zh: {
-      title: '现在 · 杨明天',
-      description: '杨明天最近在专注的事情。',
+      title: '现在 · 杨铭添',
+      description: '杨铭添最近在专注的事情。',
     },
     en: {
       title: 'Now · Yang Mingtian',
