@@ -4,17 +4,15 @@ _December 2026_
 
 ## Doing
 
-- Telling one overseas story for precision fluid control and precision temperature sensing/heating — miniature valves, thermocouples, heaters. Independent industrial sites for each line are underway, with hydronics aimed at Europe and temperature sensing and heating at the global English-speaking market.
-- The international-market team in Ningbo now has an overseas marketing manager, and is still building research, brand, online acquisition, and pipeline.
-- Preparing PartsByte, an overseas B2B site for industrial replacement parts — solenoid valves, thermocouples, micro-flow sensors — starting with inquiries rather than checkout.
-- Rebuilding how the company's products are classified and stored as master data: application scenario, product structure, and specific model, where one model can belong to several scenarios.
-- Scouting M&A in nearby precision-fluid and precision heating-sensing tracks.
-- Using software to make the product catalog, configurators, and cross-business-unit processes maintainable and reviewable.
+- Taking on the company's new business: sorting out the existing business lines, organizing the internal structure, and looking for future market opportunities.
+- My field is precision fluid control and precision temperature measurement and heating, for industrial customers.
+- Starting to plan and build new online marketing and overseas marketing businesses.
+- Continuing to look at M&A opportunities in areas close to these two product directions.
+- Using software and AI tools to make product information and cross-department processes easier to maintain.
 
 ## Following
 
-- Classifying products by how customers buy, not by technical principle or department. Data-center cooling and HVAC are close technically, but the buyers are different.
-- Precision fluid control, and what "reliable" means when heat and sensing have to hold with it.
-- How a small international team actually finds overseas buyers — and measurement you can trust.
-- Brand architecture that can travel: a name and a story that work in English, not a factory-name translation.
-- AI workflows that become part of real work systems, not another chat box.
+- How industrial products reach overseas markets, and how to build a brand that overseas customers trust.
+- Process, measurement, and reliability in precision manufacturing.
+- Organization and people: what kind of team and division of work a new business needs.
+- How AI fits into real work, while keeping the judgment that people have to make themselves.
